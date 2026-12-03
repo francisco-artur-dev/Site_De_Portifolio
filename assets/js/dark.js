@@ -1,33 +1,27 @@
-const btn = document.getElementById('dark-mode');
-const imagem = document.querySelector(".imag");
+const button = document.getElementById("dark-mode");
+const image = document.querySelector(".imag");
 
-if (btn) {
-  const modoSalvo = localStorage.getItem("modo");
+if (button) {
+    const savedMode = localStorage.getItem("modo");
+    const darkModeEnabled = savedMode === "escuro";
 
-  if (modoSalvo === "escuro") { 
-    document.body.classList.add("dark");
-    if (imagem) imagem.src = "assets/img/escuro.jpg";
-    btn.value = "Modo Claro";
-  }
+    document.body.classList.toggle("dark", darkModeEnabled);
+    button.textContent = darkModeEnabled ? "Modo Claro" : "Modo Noturno";
+    button.setAttribute("aria-pressed", String(darkModeEnabled));
 
-  btn.addEventListener("click", () => {
-    document.body.classList.toggle("dark");
-
-    const escuroAtivo = document.body.classList.contains("dark");
-    localStorage.setItem("modo", escuroAtivo ? "escuro" : "claro");
-
-    if (imagem) { 
-      imagem.src = escuroAtivo
-        ? "assets/img/escuro.jpg"
-        : "assets/img/devs.jpg";
+    if (image && darkModeEnabled) {
+        image.src = "assets/img/escuro.jpg";
     }
 
-    btn.value = escuroAtivo ? "Modo Claro" : "Modo Noturno";
-  });
+    button.addEventListener("click", () => {
+        const enabled = document.body.classList.toggle("dark");
+
+        localStorage.setItem("modo", enabled ? "escuro" : "claro");
+        button.textContent = enabled ? "Modo Claro" : "Modo Noturno";
+        button.setAttribute("aria-pressed", String(enabled));
+
+        if (image) {
+            image.src = enabled ? "assets/img/escuro.jpg" : "assets/img/devs.jpg";
+        }
+    });
 }
-
-
-
-
-
-
