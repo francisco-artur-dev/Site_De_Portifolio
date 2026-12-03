@@ -1,68 +1,56 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-AO">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site De Portfólio</title>
-    
-    <!-- Estilos -->
+    <title>Site de Portfólio</title>
     <link rel="stylesheet" href="assets/css/quad.css">
     <link rel="stylesheet" href="assets/css/modo.css">
     <link rel="stylesheet" href="assets/css/estilo.css">
     <link rel="stylesheet" href="assets/css/pic.css">
-</head> 
-
+</head>
 <body>
-        <!-- Cabeçalho -->
-        <header class="cabecalho">
-            <!-- Logo do site -->
-            <a href="#" class="logo">MeuSite</a>  
-            <!-- Botão de menu hamburguer e modo noturno -->
-           <div class="header-actions">
-               <div class="hamburguer" id="hamburguer">&#9776;</div>
-                <input type="button" class="dark-mode" value="Modo Noturno" tabindex="0"
-                                                            role="button" id="dark-mode">
-           </div>
-            <!-- Navegação do menu -->
-            <nav class="menu-nav">
-                <ul class="lista">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#join">Join Us</a></li>
-                    <li><a href="#contacts">Contacts</a></li>
-                </ul>
-            </nav>
-        </header>
+    <header class="cabecalho">
+        <a href="#home" class="logo">MeuSite</a>
+        <div class="header-actions">
+            <button type="button" class="hamburguer" id="hamburguer"
+                    aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">&#9776;</button>
+            <button type="button" class="dark-mode" id="dark-mode" aria-pressed="false">Modo Noturno</button>
+        </div>
+        <nav class="menu-nav" aria-label="Navegação principal">
+            <ul class="lista" id="main-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#join">Join Us</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        <!-- Imagem de fundo -->
-        <picture class="img">
-            <img src="assets/img/devs.jpg" alt="imagem de fundo" class="imag">
-        </picture>
+    <picture class="img">
+        <img src="assets/img/devs.jpg" alt="Equipa de desenvolvimento" class="imag">
+    </picture>
 
-        <!-- Quadrados coloridos -->
-        <section class="Quadrados">
-            <div class="lista-quadrados">
-                <div class="azul"></div>
-                <div class="amarelo"></div>
-                <div class="rosa"></div>
-                <div class="verde"></div>
-            </div>
-        </section>
+    <section class="Quadrados" aria-label="Elementos visuais">
+        <div class="lista-quadrados">
+            <div class="azul"></div>
+            <div class="amarelo"></div>
+            <div class="rosa"></div>
+            <div class="verde"></div>
+        </div>
+    </section>
 
-        <!-- Rodapé -->
-        <footer>
-            <h1 class="welcome">Welcome to Studious</h1>
-            <div class="icones">
-                <div class="icon"></div>
-                <div class="icon"></div>
-                <div class="icon"></div>
-            </div>
-            <p class="copyright">© 2025 FADev. All rights reserved.</p>
-        </footer>
-    
-    <!-- Scripts -->
-    <script src="assets/js/hamburguer.js"></script>
-    <script src="assets/js/dark.js"></script>
+    <footer>
+        <h1 class="welcome">Welcome to Studious</h1>
+        <div class="icones" aria-hidden="true">
+            <div class="icon"></div>
+            <div class="icon"></div>
+            <div class="icon"></div>
+        </div>
+        <p class="copyright">© 2025 FADev. All rights reserved.</p>
+    </footer>
+
+    <script src="assets/js/hamburguer.js" defer></script>
+    <script src="assets/js/dark.js" defer></script>
 </body>
 </html>
