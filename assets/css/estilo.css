@@ -93,15 +93,18 @@ h1 {
         width: 100%;
         background-color: rgb(2, 2, 63);
         justify-content: space-between;
-        transition: opacity 0.3s ease;
+        transition: opacity 0.3s ease, visibility 0s linear 0.3s;
         opacity: 0;
+        visibility: hidden;
         pointer-events: none;
     }
 
     .menu-nav .lista.active {
         display: flex;
         opacity: 1;
+        visibility: visible;
         pointer-events: auto;
+        transition-delay: 0s;
     }
 
     .header-actions {
