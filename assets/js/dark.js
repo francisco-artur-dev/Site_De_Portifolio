@@ -35,6 +35,7 @@
         }
 
         if (persist) {
+            savedMode = dark ? "escuro" : "claro";
             try {
                 localStorage.setItem("modo", dark ? "escuro" : "claro");
             } catch (error) {
