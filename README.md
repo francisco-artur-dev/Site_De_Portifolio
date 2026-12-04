@@ -4,8 +4,8 @@ Projecto demonstrativo de um site pessoal desenvolvido com HTML, CSS e JavaScrip
 
 ## Funcionalidades
 
-- Alternância entre modo claro e escuro, com preferência guardada no navegador.
-- Menu responsivo para dispositivos móveis.
+- Alternância entre modo claro e escuro, com preferência guardada no navegador e respeito pela preferência do sistema na primeira visita.
+- Menu responsivo para dispositivos móveis, com fecho por Escape, clique fora e selecção de ligação.
 - Elementos visuais com efeitos CSS.
 
 ## Estrutura
