@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f2f4f7">
+    <meta name="description" content="Portfólio pessoal e espaço de apresentação de projectos.">
     <title>Site de Portfólio</title>
     <link rel="stylesheet" href="assets/css/quad.css">
     <link rel="stylesheet" href="assets/css/modo.css">
@@ -11,12 +13,7 @@
 </head>
 <body>
     <header class="cabecalho">
-        <a href="#home" class="logo">MeuSite</a>
-        <div class="header-actions">
-            <button type="button" class="hamburguer" id="hamburguer"
-                    aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">&#9776;</button>
-            <button type="button" class="dark-mode" id="dark-mode" aria-pressed="false">Modo Noturno</button>
-        </div>
+        <a href="#home" class="logo" aria-label="Página inicial">MeuSite<span class="logo-dot">.</span></a>
         <nav class="menu-nav" aria-label="Navegação principal">
             <ul class="lista" id="main-menu">
                 <li><a href="#home">Home</a></li>
@@ -25,20 +22,32 @@
                 <li><a href="#contacts">Contacts</a></li>
             </ul>
         </nav>
+        <div class="header-actions">
+            <button type="button" class="dark-mode" id="dark-mode" aria-label="Activar modo escuro" aria-pressed="false">
+                <span class="theme-icon" aria-hidden="true">☾</span>
+                <span class="theme-label">Modo escuro</span>
+            </button>
+            <button type="button" class="hamburguer" id="hamburguer"
+                    aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">
+                <span aria-hidden="true">☰</span>
+            </button>
+        </div>
     </header>
 
-    <picture class="img">
-        <img src="assets/img/devs.jpg" alt="Equipa de desenvolvimento" class="imag">
-    </picture>
+    <main id="home">
+        <picture class="img">
+            <img src="assets/img/devs.jpg" alt="Equipa de desenvolvimento" class="imag">
+        </picture>
 
-    <section class="Quadrados" aria-label="Elementos visuais">
-        <div class="lista-quadrados">
-            <div class="azul"></div>
-            <div class="amarelo"></div>
-            <div class="rosa"></div>
-            <div class="verde"></div>
-        </div>
-    </section>
+        <section class="Quadrados" aria-label="Elementos visuais">
+            <div class="lista-quadrados">
+                <div class="azul" aria-hidden="true"></div>
+                <div class="amarelo" aria-hidden="true"></div>
+                <div class="rosa" aria-hidden="true"></div>
+                <div class="verde" aria-hidden="true"></div>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <h1 class="welcome">Welcome to Studious</h1>
