@@ -8,6 +8,7 @@
         menu.classList.remove("active");
         button.setAttribute("aria-expanded", "false");
         button.setAttribute("aria-label", "Abrir menu");
+        button.querySelector("span").textContent = "☰";
         if (restoreFocus) button.focus();
     };
 
@@ -17,6 +18,7 @@
         menu.classList.toggle("active", !isExpanded);
         button.setAttribute("aria-expanded", String(!isExpanded));
         button.setAttribute("aria-label", isExpanded ? "Abrir menu" : "Fechar menu");
+        button.querySelector("span").textContent = isExpanded ? "☰" : "×";
     });
 
     menu.addEventListener("click", (event) => {
