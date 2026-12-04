@@ -1,51 +1,45 @@
-/* Estilos do modo escuro */
+/* Paleta neutra: contraste confortável sem branco/preto puros. */
+:root {
+    color-scheme: light;
+    --page-bg: #f2f4f7;
+    --surface: #ffffff;
+    --surface-hover: #e9eef4;
+    --header-bg: rgba(248, 250, 252, .96);
+    --footer-bg: #e9edf2;
+    --text-main: #202b3a;
+    --text-muted: #647184;
+    --accent: #537b9f;
+    --border: #d8e0e8;
+    --focus: #7c9fbd;
+    --shadow-soft: rgba(27, 43, 61, .08);
+}
+
 body.dark {
-    background-color: black;
-    color: #f1f1f1;
-}
-/* Estilos do cabeçalho e rodapé no modo escuro */
-body.dark .cabecalho,
-body.dark footer {
-    background-color: #111;
-}
-/* Estilos dos links e textos no modo escuro */
-body.dark .menu-nav a,
-body.dark .logo,
-body.dark a,
-body.dark h1,
-body.dark p,
-body.dark li {
-    color: #f1f1f1;
+    color-scheme: dark;
+    --page-bg: #151b24;
+    --surface: #202936;
+    --surface-hover: #293747;
+    --header-bg: rgba(25, 33, 44, .97);
+    --footer-bg: #1b2430;
+    --text-main: #e5eaf0;
+    --text-muted: #a4b0bf;
+    --accent: #8eacc8;
+    --border: #354253;
+    --focus: #9bbbd8;
+    --shadow-soft: rgba(0, 0, 0, .22);
 }
 
-body.dark .dark-mode {
-    background-color: black;
-    color: #f1f1f1;
-    border: 1px solid #f1f1f1;
-    transition: all 0.3s ease;
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+body.dark .imag {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .28);
 }
 
-.dark-mode {
-    cursor: pointer;
-    border-radius: 1rem;
-    background-color: rgb(2, 2, 63);
-    color: #fff;
-    border: 1px solid #fff;
-    transition: all 0.3s ease;
-    padding: 0.2rem;
-    
+body.dark .dark-mode,
+body.dark .hamburguer {
+    background: var(--surface);
+    color: var(--text-main);
 }
 
-body.dark .dark-mode:hover { 
-    color: chocolate;
-    transition-duration: 0.5s;
-}
-.dark-mode:hover {
-    color: chocolate;
-    transition-duration: 0.5s;
-}
-
-
-
-    
+body.dark .azul { background-color: #477fa8; }
+body.dark .amarelo { background-color: #b69b55; }
+body.dark .rosa { background-color: #a65f83; }
+body.dark .verde { background-color: #4d8b78; }
